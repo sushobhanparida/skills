@@ -1,0 +1,27 @@
+# Credits and source boundaries
+
+ui-twin's prose and mobile templates are original summaries. Sources inform
+the method; they are not runtime dependencies. Research was read on
+2026-12-02. Preserve source notices if future changes copy substantial code or
+text; a repository licence is not permission to redistribute unrelated assets.
+
+| Source | Contribution | Licence / terms |
+| --- | --- | --- |
+| [Emil Kowalski: improve-animations](https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/improve-animations), [review-animations](https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/review-animations) | Purposeful motion, interruption, review evidence, scoped phases and craft curves | [MIT, Emil Kowalski](https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE) |
+| [Jakub Krehel: better-ui](https://github.com/jakubkrehel/skills/tree/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/skills/better-ui) | Surfaces, overlays, explicit inspected coverage | [MIT, Jakub Krehel](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/LICENSE) |
+| [Seth Hobson: interaction-design](https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/ui-design/skills/interaction-design) | State recipes, feedback, recovery and reduced-motion principles | [MIT, Seth Hobson](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/LICENSE) |
+| [Julien Thibeaut: improve-ui](https://github.com/ibelick/skills/tree/d6b14c379c5b5450d2a2584e27ee722a799d30fb/skills/improve-ui) | Trace contract to runtime, falsify findings, correction evidence | [MIT, Julien Thibeaut](https://github.com/ibelick/skills/blob/d6b14c379c5b5450d2a2584e27ee722a799d30fb/LICENSE) |
+| [Google Labs: Stitch design-md](https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md) | Semantic DESIGN.md shape: atmosphere, named colour roles, type, component styling and layout | [Apache-2.0](https://github.com/google-labs-code/stitch-skills/blob/main/LICENSE); upstream format credited, no Stitch service required |
+| [Apple HIG motion](https://developer.apple.com/design/human-interface-guidelines/motion), [haptics](https://developer.apple.com/design/human-interface-guidelines/playing-haptics), [accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility), [buttons](https://developer.apple.com/design/human-interface-guidelines/buttons) | Native behavior, meaningful feedback, target/accessibility guidance | Apple copyright / [site terms](https://www.apple.com/legal/internet-services/terms/site.html); paraphrased, no OSS licence assumed |
+| [SwiftUI Animation](https://developer.apple.com/documentation/swiftui/animation), [Spring](https://developer.apple.com/documentation/swiftui/spring), [sheet detents](https://developer.apple.com/documentation/swiftui/view/presentationdetents(_:)) | API definitions and named springs; native sheet ownership | Apple documentation terms; factual API references, no copied illustrations/prose |
+| [Material motion](https://m3.material.io/styles/motion), [Android motion tokens](https://github.com/material-components/material-components-android/blob/master/lib/java/com/google/android/material/motion/res/values/tokens.xml), [patterns](https://github.com/material-components/material-components-android/blob/master/docs/theming/Motion.md) | Easing definitions, transition patterns | Android source [Apache-2.0](https://github.com/material-components/material-components-android/blob/master/LICENSE); site prose has separate terms |
+| [AndroidX Compose animation](https://github.com/androidx/androidx/tree/androidx-main/compose/animation/animation-core), [MotionScheme](https://github.com/androidx/androidx/blob/androidx-main/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/MotionScheme.kt), [accessibility defaults](https://developer.android.com/develop/ui/compose/accessibility/api-defaults) | Spring definitions, standard Material scheme, hit targets | Source [Apache-2.0](https://github.com/androidx/androidx/blob/androidx-main/LICENSE.txt); documentation notices separately apply |
+| [Flutter physics](https://api.flutter.dev/flutter/physics/physics-library.html), [animations package](https://pub.dev/documentation/animations/latest/animations/) | Spring coefficient/conversion, mobile transition adapters | Framework [BSD-3-Clause](https://github.com/flutter/flutter/blob/master/LICENSE), package [BSD-3-Clause](https://github.com/flutter/packages/blob/main/packages/animations/LICENSE); documentation notices separately apply |
+| [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/docs/animations/withSpring/) | Explicit spring configuration, version-specific defaults | Source [MIT, Software Mansion](https://github.com/software-mansion/react-native-reanimated/blob/main/LICENSE); documentation notices separately apply |
+
+The locally consulted design-md source did not establish its own licence.
+The public upstream currently declares Apache-2.0, so do not describe it as MIT.
+No upstream skill text, screenshots, fonts, or proprietary documentation assets
+are bundled. Profile assignments are proposed ui-twin choices; platform API
+facts retain their citations. Dynamic upstream links must be pinned/rechecked
+against installed versions when implementing a user's app.
