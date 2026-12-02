@@ -11,6 +11,15 @@ reuse, render, and compare loop. Existing code wins; the gallery fills gaps.
 npx skills add sushobhanparida/skills --skill ui-twin
 ```
 
+The CLI installs for the detected agent. To target Claude Code explicitly:
+
+```sh
+npx skills add sushobhanparida/skills --skill ui-twin --agent claude-code
+```
+
+Claude Code installs to `.claude/skills/ui-twin`; universal agents use
+`.agents/skills/ui-twin`.
+
 ## Quick start
 
 1. In your mobile app repo, add `/.design/gallery/` to `.gitignore` and drop

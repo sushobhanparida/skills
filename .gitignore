@@ -1,0 +1,15 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local verification output and dependencies
+build/
+.dart_tool/
+node_modules/
+*.log
+
+# Keep all distributed skill files visible to Git.
+!/skills/
+!/skills/**
