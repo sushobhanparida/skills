@@ -1,6 +1,6 @@
 # Flutter render, compare, fix
 
-Copy [snapshot_harness.dart](../assets/flutter/snapshot_harness.dart) and [example_snapshot_test.dart](../assets/flutter/example_snapshot_test.dart) to `test/ui_snapshots/` in the app. The base harness requires only SDK `flutter_test`; it imports no app theme and accepts `theme:`. Replace the example widgets with production owners. Tested here on Windows with Flutter 3.41.7 / Dart 3.11.5; [Pulse proof](../examples/worked-example.md).
+Generate `lib/theme.dart` from the complete [Flutter token template](tokens-flutter.md), then copy [snapshot_harness.dart](../assets/flutter/snapshot_harness.dart) and [example_snapshot_test.dart](../assets/flutter/example_snapshot_test.dart) to `test/ui_snapshots/` in the app. The example imports that generated theme by relative path and contains the full Pulse showcase fixture. The base harness requires only SDK `flutter_test`; it imports no app theme and accepts `theme:`. In existing apps, import production widgets/theme owners rather than duplicate the example fixture. Tested here on Windows with Flutter 3.41.7 / Dart 3.11.5; [Pulse proof](../examples/worked-example.md).
 
 Fetch real fonts as in [fonts setup](../assets/flutter/fonts/README.md). Add to the existing pubspec `flutter:` section, preserving existing assets:
 

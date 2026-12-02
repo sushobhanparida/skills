@@ -32,16 +32,27 @@ export function makeTheme(dark = false, personality: Personality = 'snappy') {
   };
 }
 export type Theme = ReturnType<typeof makeTheme>;
-export const theme = makeTheme();
+export type Motion = Theme['motion'];
 // Call in a worklet, e.g. inside a gesture handler / animated reaction.
-export function settle(value: number) {
+export function settle(value: number, motion: Motion, velocity = 0) {
   'worklet';
-  return withSpring(value, theme.motion.spring);
+  return withSpring(value, {...motion.spring, velocity});
 }
-export function reveal(value: number) {
+export function reveal(value: number, motion: Motion) {
   'worklet';
-  return withTiming(value, theme.motion.timing);
+  return withTiming(value, motion.timing);
 }
+```
+
+Pass the configuration selected by the app's theme context, rather than creating a second default theme inside a helper. For example, inside a component using the app's `useTheme()` hook and an existing shared `offset` value:
+
+```ts
+const {motion} = useTheme(); // context holds makeTheme(dark, selectedPersonality)
+const drag = Gesture.Pan().onEnd(event => {
+  offset.value = settle(0, motion, event.velocityY); // same coordinate units
+});
+// In another worklet, e.g. an animated reaction:
+// opacity.value = reveal(1, motion);
 ```
 
 Use `useColorScheme()` and a context to select light/dark once; register the actual font files on both OSes and verify font names. Space/radius/type roles must match the document and production components, not only stories. Do not use spring travel for opacity: use a clamped timing transition. Pass explicit gesture velocity to withSpring when settling; do not combine duration-based and physical config keys.
