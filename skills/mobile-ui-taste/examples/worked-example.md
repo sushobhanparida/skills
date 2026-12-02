@@ -1,5 +1,11 @@
 # Pulse: a gallery distilled into a mobile UI
 
+Start in the disposable mobile app repo with `mobile-ui-taste setup`. It detects
+Flutter and the theme owners, creates and ignores `.design/gallery/`, and adds
+the mandatory marked block to `CLAUDE.md` (and `AGENTS.md` for Codex or other
+agents). With no contracts yet, its next steps are `mobile-ui-taste gallery`
+and `mobile-ui-taste distill snappy`. Setup changes no UI code and fetches nothing.
+
 Pulse is an invented habit tracker. Six original programmatic screens establish its visual vocabulary; the final Flutter UI carries that vocabulary into real, font-loaded renders. Built and inspected on Windows on 2026-12-02 with **Flutter 3.41.7 / Dart 3.11.5 / Inter 5.3.0**. No real app art or font binaries are shipped.
 
 ![Pulse: today, habit detail, log sheet, onboarding, stats and settings](img/pulse-gallery.png)
@@ -205,7 +211,7 @@ D5 Provisional (source: pulse-01, pulse-02, pulse-03).
 MOTION.md selects **snappy** from the researched personality, independently of screenshots:
 
 ```text
-Provisional (source: ui-twin snappy research preset; custom-motion proposal).
+Provisional (source: mobile-ui-taste snappy research preset; custom-motion proposal).
 micro / short / medium / long = 80 / 140 / 220 / 300 ms.
 Spatial spring: mass 1, stiffness 625, damping ratio 0.9.
 Entry cubic: (0.23,1,0.32,1).
@@ -226,7 +232,7 @@ D2 Defined (source: lib/theme.dart -> UiTokens / inputDecorationTheme /
 D3 Defined (source: lib/theme.dart -> pulseTheme.colorScheme).
 D4 Defined (source: lib/showcase.dart -> HabitSheet).
 D5 Defined (source: lib/showcase.dart -> HabitRow / TodayScreen).
-Motion profile Defined (source: lib/theme.dart -> UiTokens.profiles / entry).
+M1 Motion profile Defined (source: lib/theme.dart -> UiTokens.profiles / entry).
 Verification status: light/normal/English settled captures inspected;
 dark, enlarged text, device motion and hardware remain unverified.
 ```
@@ -268,6 +274,21 @@ The final sample `flutter test --reporter expanded` passes **four tests**: home/
 ```
 
 ## Evidence and limits
+
+The `mobile-ui-taste build a log habit sheet` report includes the contract
+updates made after rendering and comparing:
+
+```text
+Mode / outcome: build / rendered light, normal-scale fixtures; wider coverage unverified
+Contract changes: DESIGN.md → D1–D5 promoted to Defined; MOTION.md → M1 profile updated to Defined
+Twin compared: TodayScreen / HabitRow, lib/showcase.dart
+PNG paths: build/ui_snapshots/habit_sheet.png, build/ui_snapshots/habit_row.png
+Checks run / unverified checks: four sample tests passed; device motion and remaining variants unverified
+```
+
+The motion entry M1 cites `lib/theme.dart → UiTokens.profiles / entry`; its
+Defined status identifies a code owner, while timing and device checks remain
+unverified. The build's contract update records these decisions in the same change.
 
 Sample paths: `build/ui_snapshots/habit_row.png`, `build/ui_snapshots/habit_sheet.png`, `build/ui_snapshots/offline_font_probe.png`. Public images: [pulse-row.png](img/pulse-row.png), [pulse-sheet.png](img/pulse-sheet.png), [pulse-gallery.png](img/pulse-gallery.png). Each is under **150 KB**; the gallery montage is **708×1024** and each actual Flutter render is **786×1704**.
 

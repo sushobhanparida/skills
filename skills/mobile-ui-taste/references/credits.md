@@ -1,6 +1,6 @@
 # Credits and source boundaries
 
-ui-twin's prose and mobile templates are original summaries. Sources inform
+mobile-ui-taste's prose and mobile templates are original summaries. Sources inform
 the method; they are not runtime dependencies. Research was read on
 2026-12-02. Preserve source notices if future changes copy substantial code or
 text; a repository licence is not permission to redistribute unrelated assets.
@@ -22,6 +22,6 @@ text; a repository licence is not permission to redistribute unrelated assets.
 The locally consulted design-md source did not establish its own licence.
 The public upstream currently declares Apache-2.0, so do not describe it as MIT.
 No upstream skill text, screenshots, fonts, or proprietary documentation assets
-are bundled. Profile assignments are proposed ui-twin choices; platform API
+are bundled. Profile assignments are proposed mobile-ui-taste choices; platform API
 facts retain their citations. Dynamic upstream links must be pinned/rechecked
 against installed versions when implementing a user's app.

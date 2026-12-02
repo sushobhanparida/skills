@@ -1,7 +1,7 @@
 # Mobile interaction contract
 
 Use this checklist for affected states, not just the resting screenshot.
-The coverage is proposed ui-twin policy informed by the [credited sources](credits.md).
+The coverage is proposed mobile-ui-taste policy informed by the [credited sources](credits.md).
 Numerical target guidance is linked below; gesture thresholds, timings, and
 sheet heights must come from native conventions or be labelled proposed.
 

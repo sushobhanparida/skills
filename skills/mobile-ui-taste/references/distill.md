@@ -1,5 +1,12 @@
 # Distill a mobile system
 
+`build` keeps these documents current between distills: each UI change lists
+added or altered shared tokens, components, motion and interactions, then
+updates the governing contracts in the same change with entry IDs and
+Defined/Provisional provenance. It appends observed drift to DESIGN.md without
+fixing unrelated code. A full distill reconciles the wider system; it is not
+required to document each build's shared changes.
+
 ## Read code first
 
 Inspect theme declarations, platform themes, typography, spacing/radius scales,

@@ -1,8 +1,8 @@
-# Motion and interaction research for ui-twin
+# Motion and interaction research for Mobile UI Taste
 
 Read on **2026-12-02**. Scope: mobile applications built with Flutter, React Native, SwiftUI, or Jetpack Compose. These are research notes and draft decisions, not a finished implementation contract.
 
-**Evidence labels:** **verified** means stated in a linked primary source; **derived** means calculated from a linked formula; **proposed** means an original ui-twin choice requiring device validation. A screenshot establishes appearance, never timing, spring physics, gesture thresholds, or haptics. Select those from a named preset and record that provenance in MOTION.md and INTERACTIONS.md.
+**Evidence labels:** **verified** means stated in a linked primary source; **derived** means calculated from a linked formula; **proposed** means an original mobile-ui-taste choice requiring device validation. A screenshot establishes appearance, never timing, spring physics, gesture thresholds, or haptics. Select those from a named preset and record that provenance in MOTION.md and INTERACTIONS.md.
 
 ## Sources
 
@@ -131,7 +131,7 @@ For custom tween curves map the same control points to SwiftUI `Animation.timing
 
 ## Five personality drafts
 
-**Everything in this section is proposed ui-twin policy**, including duration assignments, haptics selections, stagger limits, and the choice of spring. Referenced curves and Material springs retain the verified definitions above. Test the drafts on devices before promoting them to defaults. Durations below are milliseconds; spring response is seconds. A spring's settling time is not the duration token.
+**Everything in this section is proposed mobile-ui-taste policy**, including duration assignments, haptics selections, stagger limits, and the choice of spring. Referenced curves and Material springs retain the verified definitions above. Test the drafts on devices before promoting them to defaults. Durations below are milliseconds; spring response is seconds. A spring's settling time is not the duration token.
 
 ### Common adapter contract (proposed)
 
@@ -226,7 +226,7 @@ Pattern definitions come from [MT Motion.md](https://github.com/material-compone
 
 ## Interaction checklist for mobile
 
-The following is proposed ui-twin acceptance coverage, informed by [W], [J], [A], [AH], [AA], [AD], [MT], and [CA]. Numeric target minima are sourced explicitly.
+The following is proposed mobile-ui-taste acceptance coverage, informed by [W], [J], [A], [AH], [AA], [AD], [MT], and [CA]. Numeric target minima are sourced explicitly.
 
 - **Gesture discoverability:** show a handle for a draggable sheet, visible actions for swipe-only tasks, and a menu/button alternative to long press. Indicate draggable reorder affordances. Provide a visible back/dismiss action. Do not require a tutorial to discover the primary task.
 - **Gesture correctness:** distinguish tap from drag; resolve horizontal swipes against vertical scrolling; test cancellation, fast flicks, direction reversal, multiple touches, nested scrolls, and boundary resistance. Use platform velocity and distance conventions rather than copying a web threshold. Preserve iOS edge back and Android system/predictive back.
@@ -247,7 +247,7 @@ The following is proposed ui-twin acceptance coverage, informed by [W], [J], [A]
 
 These are original structural proposals inspired by the named sources; they do not import their restrictions or workflow verbatim.
 
-| Borrowing | Source | Adaptation for ui-twin / completion criterion |
+| Borrowing | Source | Adaptation for mobile-ui-taste / completion criterion |
 | --- | --- | --- |
 | Reconnaissance before judgment | E; I | Identify framework, native component/navigation owners, token files, rendered routes, and gallery scope. Complete when every selected screen has an owner and evidence record. |
 | Explicit phases with stop/completion criteria | E | Gallery inventory → visual synthesis → motion/interaction selection → theme generation → integration → render/compare. A phase is complete only when its artifact and uncertainty list exist. |

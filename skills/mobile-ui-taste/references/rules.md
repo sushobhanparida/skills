@@ -16,8 +16,17 @@ visual variants, not platform controls themselves.
 
 Match the twin's anatomy: header or none, row structure, control placement,
 padding, footer, grouping, dismissal and state behavior. Do not add decoration
-just to make a new surface look designed. Update contracts when shared owners
-change and rerender affected consumers.
+just to make a new surface look designed. In `build`, update contracts in the
+same change when shared tokens, components, motion or interactions change,
+and rerender affected consumers. After rendering, list every shared change and
+update its governing DESIGN.md, MOTION.md, INTERACTIONS.md or RULES.md entry.
+Use stable entry IDs, **Defined** with a shared code location for implemented
+decisions, and **Provisional** for proposals. Append observed code/document
+drift to DESIGN.md without fixing unrelated code. If root contracts are absent,
+create a minimal code-backed DESIGN.md and note "run distill for a full system".
+Complete when every listed change appears in a contract, or report "no contract
+changes" with a reason. Include `Contract changes: <file → entry IDs added or
+updated, or "none: built only from existing parts">` in the build report.
 
 ## Reference and copy rules
 
@@ -47,9 +56,17 @@ to force a line.
 6. Use sentence case, 2–4 word task titles, concise subtitles, content slots
    for user/AI text; permit accessible reflow and meaningful domain exceptions.
 7. Cover affected states, safe areas, large text, and reduced motion.
-8. Update affected contracts when shared tokens/components change.
+8. In build, update DESIGN.md, MOTION.md, INTERACTIONS.md or RULES.md in the
+   same change for every added/altered shared token, component, motion or
+   interaction; list them and use entry IDs and Defined + code location or
+   Provisional provenance. Create minimal DESIGN.md if contracts are absent
+   and note "run distill for a full system". Append observed drift to DESIGN.md
+   without fixing unrelated code.
 9. Render change and twin with matched settings; open PNGs, fix, rerender.
 10. Report PNG paths, comparison, deviations, drift, and unverified coverage.
+    Include Contract changes: <file → entry IDs added or updated, or
+    "none: built only from existing parts">. Every listed shared change must
+    appear in a contract; otherwise say "no contract changes" with a reason.
 
 ## Project owners
 <Theme, shared library, navigation, state feedback, haptics, snapshot commands>

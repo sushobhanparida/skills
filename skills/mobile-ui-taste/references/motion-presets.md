@@ -3,7 +3,7 @@
 Motion describes state, direction, and object identity. It must remain
 interruptible, reversible, and subordinate to input. A screenshot supplies no
 timing or physics. **All profile assignments and numbers below are proposed
-ui-twin policy unless explicitly labelled verified or derived.** Validate on
+mobile-ui-taste policy unless explicitly labelled verified or derived.** Validate on
 devices before adopting them. Durations are milliseconds; spring response is
 seconds. Spring settling time is not a tween duration.
 

@@ -9,7 +9,7 @@ contracts and a concrete comparison target.
 
 ```text
 Task: <mobile job, platform/stack, routes and states>
-Load ui-twin/SKILL.md before UI work; follow build mode.
+Load mobile-ui-taste/SKILL.md before UI work; follow build mode.
 Read: DESIGN.md, MOTION.md, INTERACTIONS.md, RULES.md.
 Twin: <screen/state, route, shared owner paths, baseline PNG if available>.
 Reuse: <components/tokens>; extend only these owners: <scope>.
