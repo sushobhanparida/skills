@@ -39,12 +39,18 @@ contents are ignored, or a concrete existing tracking/ignore conflict is reporte
 
 Always update `CLAUDE.md`, creating it if missing. Also update `AGENTS.md` when
 it already exists or the user's agent context includes Codex or other agents;
-create it in the latter case. Use this exact block:
+create it in the latter case. In the standard block below, setup substitutes
+`<detected-app-path>` with the detected contract directory relative to the Git
+repository root, for example `apps/mobile/` or `./` for a root-level app. Write
+the concrete path into each block; never leave the placeholder. When an
+instruction file sits in the app root, setup may instead replace
+"in `<detected-app-path>` (relative to the repository root)" with "next to this
+file". Keep the markers and all other block wording standard:
 
 ```markdown
 <!-- mobile-ui-taste:start -->
 ## Mobile UI (mandatory)
-For any change users can see (screens, sheets, components, states, motion, on-screen copy), load the `mobile-ui-taste` skill and follow its `build` workflow. The design contracts are DESIGN.md, MOTION.md, INTERACTIONS.md and RULES.md at the repo root. When a change adds or alters a shared token, component, motion or interaction, update those files in the same change. Render and compare before reporting.
+For any change users can see (screens, sheets, components, states, motion, on-screen copy), load the `mobile-ui-taste` skill and follow its `build` workflow. The design contracts are DESIGN.md, MOTION.md, INTERACTIONS.md and RULES.md in `<detected-app-path>` (relative to the repository root). When a change adds or alters a shared token, component, motion or interaction, update those files in the same change. Render and compare before reporting.
 <!-- mobile-ui-taste:end -->
 ```
 

@@ -49,9 +49,9 @@ the references needed for that mode. Root documents belong to the user's app.
 
 ### setup (once per app)
 
-1. **Detect:** read [setup](references/setup.md), detect Flutter, React Native, SwiftUI or Compose from project files, and locate existing root contracts and theme owners. Complete when the stack, contract paths or absences, and active theme owners are recorded.
+1. **Detect:** read [setup](references/setup.md), detect Flutter, React Native, SwiftUI or Compose from project files, and locate contracts at the detected app root and theme owners. Complete when the stack, contract paths or absences, and active theme owners are recorded.
 2. **Protect the gallery:** create `.design/gallery/` if missing and idempotently add `/.design/gallery/` to `.gitignore`. Complete when the directory exists and Git ignores its contents.
-3. **Make the skill load every time:** write the marked mandatory block from the setup guide to `CLAUDE.md`, creating it if missing; also update `AGENTS.md` if present or if the user uses Codex or other agents. Replace the block in place on reruns, preserving other instructions. Complete when each applicable file has exactly one current block.
+3. **Make the skill load every time:** write the marked mandatory block from the setup guide to `CLAUDE.md`, creating it if missing; also update `AGENTS.md` if present or if the user uses Codex or other agents. Substitute the detected app's concrete repo-relative contract path in the block, or "next to this file" when the instruction file is at the app root. Replace the block in place on reruns, preserving other instructions. Complete when each applicable file has exactly one current block pointing to the app's contracts.
 4. **Next step:** if no contracts exist, tell the user to run `mobile-ui-taste gallery` then `mobile-ui-taste distill`; if contracts exist but no snapshot harness does, point to the stack's verification guide below. Complete when the next action and any missing contracts or harness are explicit. Setup never changes UI code or fetches anything.
 
 ### gallery
@@ -84,7 +84,7 @@ the references needed for that mode. Root documents belong to the user's app.
    1. List every shared token, component, motion or interaction behaviour added or altered by this change.
    2. Update each governing file (`DESIGN.md`, `MOTION.md`, `INTERACTIONS.md` or `RULES.md`), retaining or assigning entry IDs. Mark each entry **Defined** with its code location once it exists in shared code, or **Provisional** if it is only proposed.
    3. Append observed code/document drift to the `DESIGN.md` drift list without fixing unrelated code.
-   4. If root contracts do not exist yet, create a minimal `DESIGN.md` from what this change and the code prove; note "run distill for a full system".
+   4. If `DESIGN.md` does not exist, create a minimal code-backed `DESIGN.md`, whatever other contracts exist. Include the changed entries with provenance and owners, a drift section, and the note "run distill for a full system".
    Complete when every listed shared change appears in a contract, or the report says "no contract changes" with a reason.
 7. **Report:** use the template below. A blocked renderer means visual verification remains incomplete; report the blocker and next command without claiming a visual pass.
 
